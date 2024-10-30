@@ -1,8 +1,8 @@
 # Welcome to my Star Shooter Pro (round 2) wiki!
 
-<img align="left" width="100px" src="https://img.itch.zone/aW1nLzE3ODI1NDE3LnBuZw==/315x250%23c/AJzqsp.png" />
+<img align="right" width="100px" src="https://img.itch.zone/aW1nLzE3ODI1NDE3LnBuZw==/315x250%23c/AJzqsp.png" />
 
-This is my wiki for the [GameDevHQ](https://gamedevhq.com/)Professional Unity Developer Program Star Shooter Pro program.  This is actually my second time doing this particular program as I stalled out my first time around.  When I restarted under the updated program, I went ahead and started from scratch.  Well, not completely of course.  I had my previous project to reference and hopefully, I learned a few things along the way.  Hopefully, this one is at least slightly better than the previous one.
+This is my wiki for the [GameDevHQ](https://gamedevhq.com/)Professional Unity Developers Program Star Shooter Pro game.  This is actually my second time doing this particular program as I stalled out my first time around.  When I restarted under the updated program, I went ahead and started from scratch.  Well, not completely of course.  I had my previous project to reference and hopefully, I learned a few things along the way.  Hopefully, this one is at least slightly better than the previous one.
 
 The [GameDevHQ](https://gamedevhq.com/) program has undergone several iterations of growth.  Much of the original program can now be found on Udemy.  However, they are also currently revamping their program to include multi-tiered membership and mentoring directly.
 
