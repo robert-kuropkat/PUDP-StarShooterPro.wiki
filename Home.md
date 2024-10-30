@@ -1,7 +1,5 @@
 # Welcome to my Star Shooter Pro (round 2) wiki!
 
-<img align="right" width="100px" src="https://img.itch.zone/aW1nLzE3ODI1NDE3LnBuZw==/315x250%23c/AJzqsp.png" />
-
 This is my wiki for the [GameDevHQ](https://gamedevhq.com/)Professional Unity Developers Program Star Shooter Pro game.  This is actually my second time doing this particular program as I stalled out my first time around.  When I restarted under the updated program, I went ahead and started from scratch.  Well, not completely of course.  I had my previous project to reference and hopefully, I learned a few things along the way.  Hopefully, this one is at least slightly better than the previous one.
 
 This project is the (now) legacy 2D Game Developmnent program where we create a classic, top down, arcade style space shooter.  Because Unity makes it so easy to install and use multiple versions of the editor, I kept with version 2019 to stay consistent with the tutorial.
