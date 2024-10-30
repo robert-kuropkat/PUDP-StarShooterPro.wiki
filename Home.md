@@ -7,9 +7,3 @@ The [GameDevHQ](https://gamedevhq.com/) program has undergone several iterations
 This project is the (now) legacy 2D Game Developmnent program where we create a classic, top down, arcade style space shooter.  Because Unity makes it so easy to install and use multiple versions of the editor, I kept with version 2019 to stay consistent with the tutorial.
 
 At this time (October 2024) I have completed the guided portion of the tutorial and am now working on the final, challenge feature set which has no video tutorial and only a brief explanation of the features to add.
-
-Stay updated with this game development in the following places: 
-
-* [Itch.IO Page](https://robert-kuropkat.itch.io/gdhq-star-shooter-pro)
-* [Medium Dev Blog](https://medium.com/@robert.kuropkat/list/gdhq-star-shooter-pro-44ad1bdff2c1)
-
