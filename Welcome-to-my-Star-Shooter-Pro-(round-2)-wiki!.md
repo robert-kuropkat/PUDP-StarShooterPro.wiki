@@ -1,4 +1,3 @@
-# Welcome to my Star Shooter Pro (round 2) wiki!
 
 <img align="right" width="100px" src="https://img.itch.zone/aW1nLzE3ODI1NDE3LnBuZw==/315x250%23c/AJzqsp.png" />
 
