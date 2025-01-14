@@ -12,7 +12,7 @@ There are also a couple Udemy versions of this program:
 * [The Complete Unity C# Game Developer Bootcamp Part 1 of 2](https://www.udemy.com/course/the-complete-unity-c-game-developer-bootcamp-part-1-of-2/)
 * [The Complete Unity C# Game Developer Bootcamp Part 2 of 2](https://www.udemy.com/course/the-complete-unity-c-game-developer-bootcamp-part-2-of-2/)
 
-I also own each of these and some of them have slightly different tasks and features, so I may well mix some of them into this project.
+I also own each of these and some of them have slightly different tasks and features, so I may well mix some of them into this project making the final project a mix of five slightly different programs.
 
 Finally, a new program is currently in development at [GameDevHQ](https://gamedevhq.com/).  As that program rolls out, I may have new things to add.
 
