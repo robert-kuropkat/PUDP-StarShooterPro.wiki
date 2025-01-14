@@ -6,4 +6,14 @@ This is my wiki for the [GameDevHQ](https://gamedevhq.com/) Professional Unity D
 
 This project is the (now) legacy 2D Game Developmnent program where we create a classic, top down, arcade style space shooter.  Because Unity makes it so easy to install and use multiple versions of the editor, I kept with version 2019 to stay consistent with the tutorial.
 
-At this time (October 2024) I have completed the guided portion of the tutorial and am now working on the final, challenge feature set which has no video tutorial and only a brief explanation of the features to add.
+There are also a couple Udemy versions of this program:
+
+* [The Ultimate Guide to Game Development with Unity (Official)](https://www.udemy.com/course/the-ultimate-guide-to-game-development-with-unity/)
+* [The Complete Unity C# Game Developer Bootcamp Part 1 of 2](https://www.udemy.com/course/the-complete-unity-c-game-developer-bootcamp-part-1-of-2/)
+* [The Complete Unity C# Game Developer Bootcamp Part 2 of 2](https://www.udemy.com/course/the-complete-unity-c-game-developer-bootcamp-part-2-of-2/)
+
+I also own each of these and some of them have slightly different tasks and features, so I may well mix some of them into this project.
+
+Finally, a new program is currently in development at [GameDevHQ](https://gamedevhq.com/).  As that program rolls out, I may have new things to add.
+
+As of October 2024, I have completed the guided portion of the tutorial and am now working on the final, challenge feature set which has no video tutorial and only a brief explanation of the features to add.
