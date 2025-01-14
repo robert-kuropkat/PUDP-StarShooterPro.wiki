@@ -1,3 +1,7 @@
+## Table of Contents
+
+[Welcome to my Star Shooter Pro (round 2) wiki!]
+
 ## Welcome to my Star Shooter Pro (round 2) wiki!
 
 
