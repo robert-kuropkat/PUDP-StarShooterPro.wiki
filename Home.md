@@ -1,6 +1,6 @@
 ## Table of Contents
 
-[Welcome to my Star Shooter Pro (round 2) wiki!]
+[Welcome to my Star Shooter Pro (round 2) wiki!](https://github.com/robert-kuropkat/PUDP-StarShooterPro/wiki#welcome-to-my-star-shooter-pro-round-2-wiki)
 
 ## Welcome to my Star Shooter Pro (round 2) wiki!
 
