@@ -2,10 +2,10 @@
 
 | Key | Action |
 | --- | --- |
-| WASD/Arrow Keys | Player Movement |
-| Spacebar | Fire Weapon |
-| 1 | Arm Lasers |
-| 2 | Arm Triple Laser |
-| 3 | Arm Torpedo |
-| 4 | Arm Spiral Shot |
-| Left Shift (hold) | Thruster Increase |
+| **WASD/Arrow Keys** | _Player Movement_ |
+| **Spacebar **| _Fire Weapon_ |
+| **1** | _Arm Lasers_ |
+| **2** | _Arm Triple Laser_ |
+| **3** | _Arm Torpedo_ |
+| **4** | _Arm Spiral Shot_ |
+| **Left Shift (hold)** | _Thruster Increase_ |
